@@ -1,2 +1,4 @@
-# Azure_SDK_dotNET_repo
-Azure_SDK_dotNET_repo
+# Azure SDK .NET
+
+Official repo web url: https://github.com/Azure/azure-sdk-for-net
+
